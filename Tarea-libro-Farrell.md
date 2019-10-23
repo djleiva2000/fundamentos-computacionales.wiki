@@ -23,9 +23,9 @@ VALIDA
 ### b) productPrice = productCost
 VALIDA
 ### c) productPrice = productName
-VALIDA
+INVALIDA por que es de tipo cadena 
 ### d) productPrice = “24.95”
-INVALIDA por que no tiene que estar con caracteres especiales 
+VALIDA 
 ### e) 15.67 = productCost
 INVALIDA por que no ouede estar un numero
 ### f) productCost = $1,345.52
@@ -33,15 +33,15 @@ INVALIDA  por que no tiene que estar con caracteres especiales
 ### g) productCost = productPrice - 10 
 VALIDA
 ### h) productName = “tapete para ratón” 
-INVALIDA por que no tiene que estar con caracteres especiales 
+VALIDA 
 ### i) productCost + 20 = productPrice
-INVALIDA por que no tiene que estar separada o con espacios 
+VALIDA 
 ### j) productName = 3-inch nails
 INVALIDA por que no tiene que empezar con un numero 
 ### k) productName = 43
 VALIDO
 ### l) productName = “44”
-INVALIDA por que no tiene que estar con caracteres especiales 
+VALIDA 
 ### m) “99” = productName
 INVALIDA por que no tiene que estar con caracteres especiales 
 ### n) productName = brush
