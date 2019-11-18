@@ -32,6 +32,11 @@
        Default:
        <<"El numero ingresado esta fuera del rango establecido"
      Fin_DependiendoDe
+## EJERCIO 1:Pseint
+
+
+![](https://scontent.floh2-1.fna.fbcdn.net/v/t1.15752-9/75485996_2661521593942239_1217488967738327040_n.jpg?_nc_cat=107&_nc_oc=AQkKGh-rBbqPk-4yjlXQHitDI_1b45SsEgaz6u62D5zElwTuBOJ7u_Y2lLeOQpksUsE&_nc_ht=scontent.floh2-1.fna&oh=981169461344e8a63639fee63a38c959&oe=5E5595BD)
+
 
 ### FIN
 # EJERCICIO 2: Realice una miniespecificación que permitan determinar qué paquete se puede comprar una persona con el dinero que recibirá en diciembre, considerando lo siguiente:
@@ -65,3 +70,6 @@
      Fin_si
 ### FIN
 
+## EJERCICIO 2:Pseint
+
+![](https://scontent.floh2-1.fna.fbcdn.net/v/t1.15752-9/76727015_588080791996422_3655033760354664448_n.jpg?_nc_cat=109&_nc_oc=AQmCH_uMnZIu28CXCt7I6pedt22vQHz_iM4XvVbaHYUNvyUOrvCINuyG6kPHmZkSYrM&_nc_ht=scontent.floh2-1.fna&oh=3c53a3b67b1d1a509fa1afbca1384577&oe=5E4374B3)
